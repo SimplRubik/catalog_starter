@@ -1,0 +1,18 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="tabulate" />
+          <option value="pytest" />
+          <option value="pytest-cov" />
+          <option value="mypy" />
+          <option value="black" />
+          <option value="flake8" />
+          <option value="isort" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
